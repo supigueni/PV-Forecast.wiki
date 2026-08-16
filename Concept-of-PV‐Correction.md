@@ -19,3 +19,8 @@ If we transfer the datetime into the sun angles we can view the correction facto
 <img width="887" height="845" alt="grafik" src="https://github.com/user-attachments/assets/efbd222c-c9f7-4d6d-9e0b-e46e6dbd7c8b" />
 
 This learned parameters can be used to correct future forecasts for your individual situation at home.
+
+## Outlook
+
+- Learning the whole year will give also more datapoints for the elevation.
+- Learning a statistical correction map is also robust for outliers and provide a good forecast correction.
