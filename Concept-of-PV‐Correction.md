@@ -1,4 +1,4 @@
-# Correcting forecat data by own produced data
+# Correcting forecast data by own produced data
 
 This shows the open-meteo forecast and my produced data at home.
 
